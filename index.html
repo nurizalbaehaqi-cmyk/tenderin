@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>tenderin.online — Tender aset online, transparan & tercatat</title>
+<meta name="description" content="Ikut tender aset: kendaraan, mesin produksi, peralatan IT, dan perlengkapan kantor. Survey langsung di lokasi, tawar online, pantau peringkat lewat WhatsApp.">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="tenderin.online">
+<meta property="og:title" content="tenderin.online — Tender aset online, transparan & tercatat">
+<meta property="og:description" content="Survey langsung di lokasi, tawar online dari mana saja, pantau peringkat lewat WhatsApp.">
+<meta property="og:url" content="https://tenderin.online/">
+<meta property="og:image" content="https://tenderin.online/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preconnect" href="https://script.googleusercontent.com">
+<style>
+  html, body { margin: 0; height: 100%; background: #fff; }
+  #app { position: fixed; inset: 0; width: 100%; height: 100%; height: 100dvh; border: 0; display: block; }
+  #loader { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+            background: #fff; font: 600 22px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #111; transition: opacity .3s; z-index: 2; }
+  #loader.done { opacity: 0; pointer-events: none; }
+  #loader b { color: #e4002b; }
+  #loader i { width: 34px; height: 34px; border: 4px solid #eee; border-top-color: #e4002b; border-radius: 50%; animation: s 0.8s linear infinite; }
+  @keyframes s { to { transform: rotate(360deg); } }
+  #setup { display: none; max-width: 640px; margin: 60px auto; padding: 0 20px; font: 16px/1.6 system-ui, Arial, sans-serif; }
+  #setup h1 { font-size: 22px; color: #e4002b; }
+  noscript { display: block; max-width: 640px; margin: 60px auto; padding: 0 20px; font: 16px/1.6 system-ui, Arial, sans-serif; }
+</style>
+</head>
+<body>
+<div id="loader" role="status" aria-live="polite"><div>tenderin<b>.</b>online</div><i aria-hidden="true"></i><span style="font-size:14px;font-weight:400;color:#666">Memuat aplikasi&hellip;</span></div>
+<iframe id="app" title="tenderin.online" allow="clipboard-write; camera" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<div id="setup"><h1>Situs belum dikonfigurasi</h1><p></p></div>
+<noscript>tenderin.online membutuhkan JavaScript. Aktifkan JavaScript di browser Anda, lalu muat ulang halaman ini.</noscript>
+<script src="config.js"></script>
+<script src="wrapper.js"></script>
+</body>
+</html>
